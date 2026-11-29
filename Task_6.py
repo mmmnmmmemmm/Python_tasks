@@ -7,7 +7,7 @@ def show(setka, t):
     for row in chars:
         print(" ".join(row))
 
-def step(setka: np.ndarray) -> np.ndarray:
+def step(setka):
     frame = np.pad(setka, pad_width=1, mode="constant", constant_values=0)
     neighbours = (frame[0:-2, 1:-1] +
                   frame[0:-2, 2:] +
